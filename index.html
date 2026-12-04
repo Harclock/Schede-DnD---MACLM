@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f2024">
+  <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Schede DnD"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/favicon.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' file: data: blob:; font-src 'self' file: data: blob:; script-src 'self'; connect-src 'self' file: data: blob: https://api.github.com">
+  <title>Schede DnD</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="tabsbar"><div id="tabs"></div><button id="addtab" title="Nuovo personaggio">＋</button><button id="alltabs" title="Tutti i personaggi">☰</button></div>
+    <div id="tools"></div>
+    <div id="condbar"></div>
+    <div id="main"><div id="scroll"><div id="pages"></div></div><aside id="side"></aside></div>
+  </div>
+  <div id="layer"></div><div id="fxed"></div><div id="toasts"></div><div id="fonttb"></div><div id="sug"></div><div id="ctx"></div>
+  <datalist id="fontlist"></datalist>
+  <script src="src/data.js"></script>
+  <script src="src/formula.js"></script>
+  <script src="src/rules.js"></script>
+  <script src="src/store.js"></script>
+  <script src="src/rich.js"></script>
+  <script src="src/sync.js"></script>
+  <script src="src/pages.js"></script>
+  <script src="src/app.js"></script>
+  <script src="src/cloudui.js"></script>
+  <script src="src/mobile.js"></script>
+</body>
+</html>
